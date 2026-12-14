@@ -1,0 +1,12 @@
+
+patient_id,age,gender,admission_type,department,admission_date,discharge_date,billing_amount
+101,45,Male,Emergency,Cardiology,2026-01-05,2026-01-09,25000
+102,32,Female,Elective,Neurology,2026-01-06,2026-01-10,18000
+103,60,Male,Urgent,Orthopedics,2026-01-07,2026-01-12,32000
+104,25,Female,Emergency,Cardiology,2026-01-08,2026-01-11,22000
+105,50,Male,Elective,General,2026-01-09,2026-01-13,15000
+106,38,Female,Urgent,Neurology,2026-01-10,2026-01-14,28000
+107,70,Male,Emergency,Orthopedics,2026-01-11,2026-01-16,35000
+108,29,Female,Elective,General,2026-01-12,2026-01-15,12000
+109,55,Male,Urgent,Cardiology,2026-01-13,2026-01-18,30000
+110,42,Female,Emergency,Neurology,2026-01-14,2026-01-17,20000
